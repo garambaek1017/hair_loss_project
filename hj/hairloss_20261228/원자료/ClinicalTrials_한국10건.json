@@ -1,0 +1,679 @@
+{
+  "totalCount": 10,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07490327",
+          "briefTitle": "Assessment of Dutasteride Topical Solution in Male Androgenetic Alopecia"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyFirstPostDateStruct": {
+            "date": "2026-03-24"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Moogene Medi Co., Ltd"
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 30,
+            "type": "ESTIMATED"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AD-303A",
+              "description": "Topical AD-303A applied to the scalp according to the study protocol."
+            },
+            {
+              "name": "AD-3031",
+              "description": "Oral AD-3031 administered according to the study protocol."
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Maximum observed plasma concentration (Cmax) of dutasteride"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06916793",
+          "briefTitle": "A Phase 3 Study to Evaluate the Safety and Efficacy of CKD-843 in Male Patients With Androgenetic Alopecia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "studyFirstPostDateStruct": {
+            "date": "2025-04-08"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Chong Kun Dang Pharmaceutical"
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 288,
+            "type": "ESTIMATED"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CKD-843 dose#1",
+              "description": "IM injection every 3 months for 12 months"
+            },
+            {
+              "name": "CKD-843 dose#2",
+              "description": "IM injection every 3 months for 12 months"
+            },
+            {
+              "name": "Placebo of CKD-843 dose",
+              "description": "IM injection every 3 months for 12 months"
+            },
+            {
+              "name": "Dutasteride Capsules",
+              "description": "oral, once daily, 12 months"
+            },
+            {
+              "name": "Placebo of Dutasteride Capsule",
+              "description": "oral, once daily, 12 months"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Total number of hair Changes"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05677438",
+          "briefTitle": "A Phase 2 Study to Evaluate the Safety and Efficacy of CKD-498 in Female Patients With Androgenetic Alopecia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2023-01-10"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Chong Kun Dang Pharmaceutical"
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 121,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CKD-498 dose#1",
+              "description": "oral, once daily, 24 weeks"
+            },
+            {
+              "name": "CKD-498 dose#2",
+              "description": "oral, once daily, 24 weeks"
+            },
+            {
+              "name": "CKD-498 dose#3",
+              "description": "oral, once daily, 24 weeks"
+            },
+            {
+              "name": "Placebo of CKD-498 dose#1",
+              "description": "oral, once daily, 24 weeks"
+            },
+            {
+              "name": "Placebo of CKD-498 dose#2",
+              "description": "oral, once daily, 24 weeks"
+            },
+            {
+              "name": "Placebo of CKD-498 dose#3",
+              "description": "oral, once daily, 24 weeks"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Total number of hair Changes"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Gyeonggi-do",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04825561",
+          "briefTitle": "A Study to Evaluate the Efficacy and Safety of AD-208"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2021-04-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Addpharma Inc."
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 139,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AD-208",
+              "description": "PO, Once daily(QD), 24weeks"
+            },
+            {
+              "name": "AD-2081",
+              "description": "PO, Once daily(QD), 24weeks"
+            },
+            {
+              "name": "placebo of AD-208",
+              "description": "PO, Once daily(QD), 24weeks"
+            },
+            {
+              "name": "placebo of AD-2081",
+              "description": "PO, Once daily(QD), 24weeks"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "The amount of Change in the total number of hairs"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04214808",
+          "briefTitle": "To Evaluate the Pharmacokinetics and Safety of AD-208"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2020-01-02"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Addpharma Inc."
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AD-208",
+              "description": "Dutasteride 0.2mg"
+            },
+            {
+              "name": "Avodart Soft Capsule 0.5mg",
+              "description": "Dutasteride 0.5mg"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Area under the curve in time plot (AUCt)"
+            },
+            {
+              "measure": "Peak Plasma Concentration (Cmax)"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Daegu",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02824380",
+          "briefTitle": "Pharmacokinetics/ Pharmacodynamics and Safety of DA-4001 in Healthy Male Subjects With Androgenic Alopecia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2016-07-06"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Dong-A ST Co., Ltd."
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 14,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "DA-4001 H",
+              "description": "5% minoxidil / high dose of finasteride"
+            },
+            {
+              "name": "DA-4001 L",
+              "description": "5% minoxidil / low dose of finasteride"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Css,max(Maximum steady state concentration) of Finasteride(ng/mL)"
+            },
+            {
+              "measure": "AUCtau(Area under the plasma concentration versus time curve) of Finasteride (ng·hr/mL)"
+            },
+            {
+              "measure": "Change from baseline of testosterone and DHT(ng/mL)"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Busan",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02280603",
+          "briefTitle": "Clinical Trial to Explore the Efficacy and Safety of DA-4001 After Topical Application"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2014-10-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Dong-A ST Co., Ltd."
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 60,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "DA-4001C",
+              "description": "1ml by topical application twice a day"
+            },
+            {
+              "name": "5% minoxidil",
+              "description": "1ml by topical application twice a day"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Change from baseline in target area hair count per cm2 at week 24, as assessed by phototrichogram"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02014584",
+          "briefTitle": "Sexual Function in Men Receiving Dutasteride for Androgenetic Alopecia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2013-12-18"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Stiefel, a GSK Company"
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 117,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dutasteride",
+              "description": "Dutasteride will be supplied as soft gelatin capsules, containing 0.5 mg of dutasteride to be administered orally."
+            },
+            {
+              "name": "Placebo",
+              "description": "Dutasteride matching placebo will be supplied as capsules to be administered orally."
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Number of Participants With Adverse Events (AE) Related to Sexual Function in the Double-blind Treatment Period"
+            },
+            {
+              "measure": "Number of Participants With AE Related to Sexual Function in the Open-label Treatment Period"
+            },
+            {
+              "measure": "Number of Participants With AE Related to Sexual Function for the Double-blind and Open-label Combined Periods"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Santiago",
+              "country": "Chile"
+            },
+            {
+              "city": "Pokfulam",
+              "country": "Hong Kong"
+            },
+            {
+              "city": "Shatin",
+              "country": "Hong Kong"
+            },
+            {
+              "city": "Singapore",
+              "country": "Singapore"
+            },
+            {
+              "city": "Chungcheongnam-do",
+              "country": "South Korea"
+            },
+            {
+              "city": "Daejeon",
+              "country": "South Korea"
+            },
+            {
+              "city": "Gwangju",
+              "country": "South Korea"
+            },
+            {
+              "city": "Gyeonggi-do",
+              "country": "South Korea"
+            },
+            {
+              "city": "Incheon",
+              "country": "South Korea"
+            },
+            {
+              "city": "Jeonju-si, Jeollabuk-do",
+              "country": "South Korea"
+            },
+            {
+              "city": "Kangwon-Do",
+              "country": "South Korea"
+            },
+            {
+              "city": "Pusan",
+              "country": "South Korea"
+            },
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            },
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            },
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            },
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            },
+            {
+              "city": "Taipei",
+              "country": "Taiwan"
+            },
+            {
+              "city": "Taipei",
+              "country": "Taiwan"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01548066",
+          "briefTitle": "The Efficacy and Safety of Topical Valproic Acid in Preventing Hair Loss"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2012-03-08"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Seoul National University Hospital"
+          }
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Valproic Acid",
+              "description": "spray 7.2% of sodium valproate on scalp twice a day (morning and evening) for 24 weeks"
+            },
+            {
+              "name": "Control placebo",
+              "description": "spray vehicle without sodium valproate on scalp twice a day (morning and evening) for 24 weeks"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "linear hair growth rate"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Seoul",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01004809",
+          "briefTitle": "AVODART® Alopecia Post-marketing Surveillance (PMS)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "studyFirstPostDateStruct": {
+            "date": "2009-10-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "GlaxoSmithKline"
+          }
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 712,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dutasteride",
+              "description": "Basically there is no treatment allocation. Subjects who would be administered of dutasteride at their physicians' discretion will be enrolled. Dosage regimen will be recommended according to the prescribing information. Subjects will be enrolled consecutively."
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Occurrence of adverse event after dutasteride administration"
+            }
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "city": "Daejeon",
+              "country": "South Korea"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

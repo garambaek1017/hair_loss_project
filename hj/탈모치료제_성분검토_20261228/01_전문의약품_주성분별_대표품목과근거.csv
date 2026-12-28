@@ -1,0 +1,20 @@
+﻿반영,주성분,함량과 제형,탈모 적응증,제품명,주성분코드,허가업체·수입사,탈모급여상한가,상한가 기준 단위,품목기준코드,식약처 허가사항,코드 대조 자료,비고
+기존,피나스테리드,1 mg 정제,남성형,프로페시아정 1mg,159002ATB,한국오가논,비급여,,200009059,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009059,https://drug.hospitalk.net/item/200009059,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+기존,두타스테리드,0.5 mg 연질캡슐,남성형,아보다트연질캡슐 0.5mg,458801ACS,글락소스미스클라인,비급여,,200409982,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200409982,https://drug.hospitalk.net/item/200409982,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+기존,피나스테리드,2.275 mg/mL 스프레이,남성형,핀쥬베스프레이,미확인,보령,비급여,,202203492,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203492,https://drug.hospitalk.net/item/202203492,품목에 연결된 주성분코드 미확인. 경구제 코드 사용 금지
+기존,바리시티닙,2 mg 정제,중증 원형,올루미언트정 2mg,667901ATB,한국릴리,12628원,정,201708280,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708280,https://drug.hospitalk.net/item/201708280,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+기존,바리시티닙,4 mg 정제,중증 원형,올루미언트정 4mg,667902ATB,한국릴리,18942원,정,201708281,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708281,https://drug.hospitalk.net/item/201708281,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+기존,리틀레시티닙토실산염,50 mg 경질캡슐,중증 원형,리트풀로캡슐 50mg,738201ACH,한국화이자제약,등재가 미확인,,202402300,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402300,https://drug.hospitalk.net/item/202402300,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+기존,유파다시티닙반수화물,15 mg 서방정,중증 원형,린버크서방정 15mg,689901ATR,한국애브비,탈모 급여 미확인,,202004222,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004222,https://drug.hospitalk.net/item/202004222,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+기존,유파다시티닙반수화물,30 mg 서방정,중증 원형,린버크서방정 30mg,689902ATR,한국애브비,탈모 급여 미확인,,202201070,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201070,https://drug.hospitalk.net/item/202201070,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+기존,트리암시놀론아세토니드,40 mg/mL 주사제,원형,트리암시놀론주사 40mg,243335BIJ,동광제약,700원,1mL,197500023,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197500023,https://drug.hospitalk.net/item/197500023,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+기존,베타메타손포스페이트나트륨,베타메타손 4 mg/mL 주사제,원형,글로베타메타손주 4mg,116530BIJ,킵스바이오파마,424원,1mL,199901323,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901323,https://drug.hospitalk.net/item/199901323,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,두타스테리드,0.5 mg 정제,남성형,다모다트정 0.5mg,458801ATB,현대약품,비급여,,201802931,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802931,https://drug.hospitalk.net/item/201802931,전립선비대증 급여가 제외
+추가,두타스테리드,0.2 mg 정제,남성형,두발칸정 0.2mg,458802ATB,경동제약,비급여,,202401803,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401803,https://drug.hospitalk.net/item/202401803,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+추가,바리시티닙,1 mg 정제,중증 원형,올루미언트정 1mg,667903ATB,한국릴리,등재가 미확인,,202402172,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402172,https://drug.hospitalk.net/item/202402172,탈모 기준. 다른 적응증의 금액은 적용하지 않음
+추가,베타메타손,0.5 mg 정제,원형,신일베타메타손정 0.5mg,116401ATB,신일제약,20원,정,197900378,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900378,https://drug.hospitalk.net/item/197900378,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,트리암시놀론,1 mg 정제,원형,트라시논정 1mg,243201ATB,초당약품공업,21원,정,199401972,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401972,https://drug.hospitalk.net/item/199401972,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,트리암시놀론,2 mg 정제,원형,트라시논정 2mg,243202ATB,초당약품공업,30원,정,199903340,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199903340,https://drug.hospitalk.net/item/199903340,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,트리암시놀론,4 mg 정제,원형,트라시논정 4mg,243203ATB,초당약품공업,44원,정,198701725,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198701725,https://drug.hospitalk.net/item/198701725,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,플루오시노니드,0.05% 액제,원형,스테파론액 0.05% 35mL,160834CLQ,동화약품,2938원,35mL/병,199800865,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800865,https://drug.hospitalk.net/item/199800865,품목별 약가이며 실제 급여 인정은 진료 기준에 따름
+추가,플루오시노니드,0.05% 크림,원형,라이덱스크림 0.05% 450g,160835CCM,종근당,26100원,450g 규격,197400031,https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197400031,https://www.drug.hospitalk.net/standard/8806433004316,식약처 보험약가 칸 공란. 450g 급여목록 전재 자료 대조 https://www.yakcheck.co.kr/medicine/643300431
